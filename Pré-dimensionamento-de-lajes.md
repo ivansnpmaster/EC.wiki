@@ -11,4 +11,4 @@ As dimensões mínimas especificadas na NBR 6118 são:
 * h ≥ 10 cm para estacionamento para veículos até 30 kN;
 * h ≥ 12 cm para estacionamento para veículos com mais de 30 kN.
 
-Tentar sempre arredondar para o inteiro superior mais próximo, a fim de facilitar a confecção da forma da laje, sempre se atentando ao mínimo exigido na norma.
+Tentar sempre **arredondar** para o **inteiro superior mais próximo**, a fim de **facilitar a confecção da forma da laje**, sempre se atentando ao mínimo exigido na norma.
