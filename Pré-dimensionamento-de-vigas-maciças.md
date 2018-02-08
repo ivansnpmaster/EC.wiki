@@ -15,7 +15,7 @@ Para o pré-dimensionamento da **altura** de vigas, deve-se observar o número d
 ![](https://latex.codecogs.com/gif.latex?h%3D%5Cfrac%7BL%7D%7B10%7D)
 > Onde _**h**_ é a altura da viga e _**L**_ seu comprimento.
 
-O professor dessa matéria, Guilherme Basílio Vick, **não** pré-dimensiona vigas com **menos de 25 cm** de altura.`
+O professor dessa matéria, Guilherme Basílio Vick, **não** pré-dimensiona vigas com **menos de 25 cm** de altura.
 
 ***
 
