@@ -4,7 +4,7 @@ Esta wiki é um **condensado de informações** para consulta da matéria "Estru
 
 Abaixo estão os tópicos abordados da matéria, os marcados foram elaborados e já estão disponíveis para consulta.
 - [x] [Pré-dimensionamento de lajes maciças](https://github.com/Ivansnpmaster/estruturas-de-concreto-I/wiki/Pr%C3%A9-dimensionamento-de-lajes-maci%C3%A7as)
-- [ ] Pré-dimensionamento de vigas maciças
+- [x] [Pré-dimensionamento de vigas maciças](https://github.com/Ivansnpmaster/estruturas-de-concreto-I/wiki/Pr%C3%A9-dimensionamento-de-vigas-maci%C3%A7as)
 - [ ] Pré-dimensionamento de pilares maciços
 - [ ] Cargas nas lajes
 - [ ] Cargas nas vigas
