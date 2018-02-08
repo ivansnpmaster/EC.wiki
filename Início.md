@@ -11,3 +11,5 @@ Abaixo estão os tópicos abordados da matéria, os marcados foram elaborados e 
 - [ ] Cargas nas vigas
 - [ ] Cargas nos pilares
 - [ ] Cargas acidentais em edifícios (NBR 6120)
+- [ ] Dimensionamento da taxa de armadura para lajes maciças apoiadas em uma direção
+- [ ] Dimensionamento da taxa de armadura para lajes maciças apoiadas em duas direções
