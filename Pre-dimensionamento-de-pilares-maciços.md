@@ -1,16 +1,17 @@
 Os pilares são pré-dimensionados para atuarem com uma **tensão de serviço** (![](https://latex.codecogs.com/gif.latex?%5Csigma)) [](https://latex.codecogs.com/gif.latex?%5Csigma%20%3D1%2C0) de **1,0** a **1,5 kN/cm²** submetidos a uma ação de **10** a **12 kN/m²** por pavimento (carga por pavimento).
-
+***
 Deve-se considerar os seguintes tópicos para a obtenção das medidas de seção dos pilares:
 * Espessura dos blocos (**19 cm** para pilares externos e **14 cm** para internos);
 * Tensão de serviço;
 * Carga por pavimento;
 * Número de pavimentos.
-
+***
 A carga na base do pilar é o produto:
 
 ![](https://latex.codecogs.com/gif.latex?F_%7Bb%7Di%3DA_%7Binf%7Di%5Ctimes%20F_%7Bpav%7D%5Ctimes%20N_%7Bpav%7D)
 > Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20F_%7Bb%7Di) é a força na base do pilar ![](https://latex.codecogs.com/gif.latex?i), ![](https://latex.codecogs.com/gif.latex?%5Cinline%20A_%7Binf%7Di) é a área de influência das lajes no pilar ![](https://latex.codecogs.com/gif.latex?i), ![](https://latex.codecogs.com/gif.latex?%5Cinline%20F_%7Bpav%7D) é a carga por pavimento e ![](https://latex.codecogs.com/gif.latex?%5Cinline%20N_%7Bpav%7D) é o número de pavimentos.
-
-Obtida a carga na base do pilar, pode-se obter a área da seção pelo quociente:
+***
+Obtida a carga na base do pilar, pode-se obter a área da seção pelo quociente, lembrando-se que ![](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Csigma%3DF/A):
 
 ![](https://latex.codecogs.com/gif.latex?A_%7Bi%7D%3D%5Cfrac%7BF_%7Bb%7Di%7D%7B%5Csigma%7D)
+> Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20A_%7Bi%7D) é a área da seção transversal do pilar ![](https://latex.codecogs.com/gif.latex?i)
