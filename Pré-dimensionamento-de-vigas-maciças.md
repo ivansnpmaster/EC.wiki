@@ -2,15 +2,15 @@ Para o pré-dimensionamento da **altura** de vigas, deve-se observar o número d
 ***
 * Para **vigas contínuas** com mais de dois apoios, subdivide-se a viga em vigas menores, portanto:
 
-![](https://latex.codecogs.com/gif.latex?h%3DL%5Ctimes%20%5Cfrac%7Bli%7D%7B10%7D)
-> Onde _**h**_ é a altura da viga, _**L**_ é o comprimento total e _**li**_ é 0,75 para vigas nas extremidades e 0,7 para as demais. Adota-se a maior altura encontrada para toda a seção.
+![](https://latex.codecogs.com/gif.latex?h%3Dc*L)
+> Onde _**h**_ é a altura da viga, _**L**_ é o comprimento total e _**c**_ é 0,75 para vigas nas extremidades e 0,7 para as demais. Adota-se a maior altura encontrada para toda a seção.
 ***
 * Para **vigas em balanço**
 
 ![](https://latex.codecogs.com/gif.latex?h%3D%5Cfrac%7BL%7D%7B5%7D)
 > Onde _**h**_ é a altura da viga e _**L**_ seu comprimento.
 ***
-* Para vigas biapoiadas
+* Para vigas **biapoiadas**
 
 ![](https://latex.codecogs.com/gif.latex?h%3D%5Cfrac%7BL%7D%7B10%7D)
 > Onde _**h**_ é a altura da viga e _**L**_ seu comprimento.
