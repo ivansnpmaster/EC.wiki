@@ -15,7 +15,7 @@ A carga na base do pilar é o produto:
 ![](https://latex.codecogs.com/gif.latex?F_%7Bb%7Di%3DA_%7Binf%7Di%5Ctimes%20F_%7Bpav%7D%5Ctimes%20N_%7Bpav%7D)
 > Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20F_%7Bb%7Di) é a força na base do pilar ![](https://latex.codecogs.com/gif.latex?i), ![](https://latex.codecogs.com/gif.latex?%5Cinline%20A_%7Binf%7Di) é a área de influência das lajes no pilar ![](https://latex.codecogs.com/gif.latex?i), ![](https://latex.codecogs.com/gif.latex?%5Cinline%20F_%7Bpav%7D) é a carga por pavimento e ![](https://latex.codecogs.com/gif.latex?%5Cinline%20N_%7Bpav%7D) é o número de pavimentos.
 
-As dimensões da área de influência das lajes em um determinado pilar é montada a partir da **metade da distância até os pilares adjacentes**, como na seguinte imagem:
+As dimensões da área de influência das lajes em um determinado pilar são montadas a partir da **metade da distância até os pilares adjacentes**, como na seguinte imagem:
 
 ![](https://github.com/Ivansnpmaster/estruturas-de-concreto-I/blob/master/Imagens/%C3%81rea%20de%20influ%C3%AAncia%20das%20lajes%20nos%20pilares.jpg)
 
