@@ -25,5 +25,6 @@ Obtida a carga na base do pilar, pode-se obter a área da seção pelo quociente
 ***
 
 A **área mínima** de seção transversal para pilares é de **360 cm²** e deve ser adotada caso a equação acima dê um valor inferior.
+Obtida a área da seção, pode-se finalmente obter a estimativa das dimensões do pilar. Tem-se previamente uma das dimensões (19 cm para pilares externos e 14 cm para internos) e pode-se encontrar a restante a partir da equação da área do retângulo (![](https://latex.codecogs.com/gif.latex?%5Cinline%20A_%7Bi%7D%20%3D%20b%20%5Ctimes%20a)).
 
- 
+A nomenclatura das dimensões dos pilares em projetos de estruturas (plantas) é **Pi (horizontal x vertical)**, por exemplo, **P5 (19 x 35)**.
