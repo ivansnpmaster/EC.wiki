@@ -1,0 +1,1 @@
+Os pilares são pré-dimensionados para atuarem com uma tensão de serviço [](https://latex.codecogs.com/gif.latex?%5Csigma%20%3D1%2C0) a 1,5 kN/cm² submetidos a uma ação de 10 a 12 kN/m² por pavimento.
