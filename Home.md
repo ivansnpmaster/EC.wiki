@@ -6,7 +6,7 @@ Abaixo estão os tópicos abordados da matéria, os marcados foram elaborados e 
 
 - [x] [Pré-dimensionamento de lajes maciças](https://github.com/Ivansnpmaster/estruturas-de-concreto-I/wiki/Pr%C3%A9-dimensionamento-de-lajes-maci%C3%A7as)
 - [x] [Pré-dimensionamento de vigas maciças](https://github.com/Ivansnpmaster/estruturas-de-concreto-I/wiki/Pr%C3%A9-dimensionamento-de-vigas-maci%C3%A7as)
-- [ ] Pré-dimensionamento de pilares maciços
+- [x] [Pré-dimensionamento de pilares maciços](https://github.com/Ivansnpmaster/estruturas-de-concreto-I/wiki/Pr%C3%A9-dimensionamento-de-pilares-maci%C3%A7os)
 - [ ] Cargas nas lajes
 - [ ] Cargas nas vigas
 - [ ] Cargas nos pilares
