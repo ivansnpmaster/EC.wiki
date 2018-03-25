@@ -3,7 +3,7 @@ Para o pré-dimensionamento da espessura das lajes maciças, deve-se utilizar a 
 ![](https://latex.codecogs.com/gif.latex?h%3D%5Cfrac%7Blx%7D%7B40%7D)
 > Onde _**h**_ é a altura da laje e _**lx**_ a menor medida de um dos lados da laje.
 
-As dimensões mínimas especificadas na NBR 6118 são:
+As dimensões mínimas especificadas na **NBR 6118/14** são:
 
 * h ≥ 7 cm para lajes de cobertura (não em balanço);
 * h ≥ 8 cm para lajes de piso (não em balanço);
