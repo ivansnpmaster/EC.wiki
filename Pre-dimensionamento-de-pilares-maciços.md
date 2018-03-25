@@ -5,3 +5,7 @@ Deve-se considerar os seguintes tópicos para a obtenção das medidas de seçã
 * Tensão de serviço;
 * Carga por pavimento;
 * Número de pavimentos.
+
+A carga na base do pilar é o produto:
+
+![](https://latex.codecogs.com/gif.latex?F_%7Bb%7D%3DA_%7Binf%7D%5Ctimes%20F_%7Bpav%7D%5Ctimes%20N_%7Bpav%7D)
