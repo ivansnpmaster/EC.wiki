@@ -10,3 +10,7 @@ A carga na base do pilar é o produto:
 
 ![](https://latex.codecogs.com/gif.latex?F_%7Bb%7Di%3DA_%7Binf%7Di%5Ctimes%20F_%7Bpav%7D%5Ctimes%20N_%7Bpav%7D)
 > Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20F_%7Bb%7Di) é a força na base do pilar ![](https://latex.codecogs.com/gif.latex?i), ![](https://latex.codecogs.com/gif.latex?%5Cinline%20A_%7Binf%7Di) é a área de influência das lajes no pilar ![](https://latex.codecogs.com/gif.latex?i), ![](https://latex.codecogs.com/gif.latex?%5Cinline%20F_%7Bpav%7D) é a carga por pavimento e ![](https://latex.codecogs.com/gif.latex?%5Cinline%20N_%7Bpav%7D) é o número de pavimentos.
+
+Obtida a carga na base do pilar, pode-se obter a área da seção pelo quociente:
+
+![](https://latex.codecogs.com/gif.latex?A_%7Bi%7D%3D%5Cfrac%7BF_%7Bb%7Di%7D%7B%5Csigma%7D)
