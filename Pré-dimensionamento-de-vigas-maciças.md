@@ -12,14 +12,14 @@ Para o pré-dimensionamento da **altura** de vigas, deve-se observar o número d
 * Para **vigas em balanço**
 
 ![](https://latex.codecogs.com/gif.latex?h%3D%5Cfrac%7BL%7D%7B5%7D)
-> Onde _**h**_ é a altura da viga e _**L**_ seu comprimento.
+> Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20h) é a altura da viga e ![](https://latex.codecogs.com/gif.latex?%5Cinline%20L) seu comprimento.
 
 ***
 
 * Para vigas **biapoiadas**
 
 ![](https://latex.codecogs.com/gif.latex?h%3D%5Cfrac%7BL%7D%7B10%7D)
-> Onde _**h**_ é a altura da viga e _**L**_ seu comprimento.
+> Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20h) é a altura da viga e ![](https://latex.codecogs.com/gif.latex?%5Cinline%20L) seu comprimento.
 
 ***
 
