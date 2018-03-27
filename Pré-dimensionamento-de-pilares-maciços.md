@@ -17,7 +17,7 @@ A carga na base do pilar é o produto:
 
 As dimensões da área de influência das lajes em um determinado pilar são montadas a partir da **metade da distância até os pilares adjacentes**, como na seguinte imagem:
 
-![](https://github.com/Ivansnpmaster/estruturas-de-concreto-I/blob/master/Imagens/%C3%81rea%20de%20influ%C3%AAncia%20das%20lajes%20nos%20pilares.jpg)
+![](https://github.com/ivansnpmaster/estruturas-de-concreto-I/blob/master/Imagens/%C3%81rea%20de%20influ%C3%AAncia%20das%20lajes%20nos%20pilares.jpg)
 
 ***
 
