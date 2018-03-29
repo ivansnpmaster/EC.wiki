@@ -31,4 +31,4 @@ Encontra-se geralmente no teto de banheiros, onde há passagem da tubulação.
 Consiste na consideração da influência das paredes sobre a laje.
 
 ![](https://latex.codecogs.com/gif.latex?g4%3D%5Cfrac%7B%5Cgamma%20_%7Ba%7D%5Ctimes%20V_%7Bp%7D%7D%7Blx%5Ctimes%20ly%7D)
-> Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cgamma%20_%7Ba%7D) é o peso específico da alvenaria em ![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/m%5E%7B3%7D)
+> Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cgamma%20_%7Ba%7D) é o peso específico da alvenaria em ![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/m%5E%7B3%7D), ![](https://latex.codecogs.com/gif.latex?%5Cinline%20V_%7Bp%7D) é o volume da alvenaria sobre a laje em ![](https://latex.codecogs.com/gif.latex?%5Cinline%20m%5E%7B3%7D) e o denominador ![](https://latex.codecogs.com/gif.latex?%5Cinline%20lx%5Ctimes%20ly) é a área da laje na qual ficará distribuída a carga da alvenaria em ![](https://latex.codecogs.com/gif.latex?%5Cinline%20m%5E%7B2%7D).
