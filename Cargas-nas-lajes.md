@@ -13,7 +13,7 @@ As cargas permanentes podem ser subdivididas em 4 principais, sendo:
 
 * **Revestimento** (![](https://latex.codecogs.com/gif.latex?%5Cinline%20g2))
 
-Considera-se geralmente de **1,0** a **1,5 ![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/m%5E%7B2%7D)**.
+Considera-se geralmente de **1,0** a **1,5** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/m%5E%7B2%7D).
 
 ***
 
@@ -22,7 +22,7 @@ Considera-se geralmente de **1,0** a **1,5 ![](https://latex.codecogs.com/gif.la
 Encontra-se geralmente no teto de banheiros, onde há passagem da tubulação.
 
 ![](https://latex.codecogs.com/gif.latex?g3%3D%5Cgamma%20_%7Be%7D%5Ctimes%20h_%7Be%7D)
-> Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cgamma%20_%7Be%7D) é o peso específico do enchimento em ![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/m%5E%7B3%7D) e ![](https://latex.codecogs.com/gif.latex?%5Cinline%20h_%7Be%7D) é a altura do enchimento em ![](https://latex.codecogs.com/gif.latex?%5Cinline%20m). Portanto, a unidade de ![](https://latex.codecogs.com/gif.latex?%5Cinline%20g3) é ![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/m%5E%7B2%7D), ficando em função da área da laje.
+> Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cgamma%20_%7Be%7D) é o peso específico do enchimento em [![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/m%5E%7B3%7D)] e ![](https://latex.codecogs.com/gif.latex?%5Cinline%20h_%7Be%7D) é a altura do enchimento em [![](https://latex.codecogs.com/gif.latex?%5Cinline%20m)]. Portanto, a unidade de ![](https://latex.codecogs.com/gif.latex?%5Cinline%20g3) é [![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/m%5E%7B2%7D)], ficando em função da área da laje.
 
 ***
 
@@ -39,3 +39,10 @@ Alguns exemplos de cargas acidentais em edifícios (NBR 6120):
 * Dormitório, sala, cozinha e banheiro (**1,5** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/m%5E%7B2%7D));
 * Despensa, área de serviço (**2,0** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/m%5E%7B2%7D));
 * Varanda (**3,0** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/m%5E%7B2%7D)).
+
+***
+
+Conhecendo-se as cargas permanentes e acidentais, considera-se a carga final na laje como:
+
+![](https://latex.codecogs.com/gif.latex?P%3DP_%7Bpe%7D&plus;P_%7Bac%7D%3D%28g1&plus;g2&plus;g3&plus;g4%29&plus;P_%7Bac%7D)
+> Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20P_%7Bpe%7D) é a carga permanente total e ![](https://latex.codecogs.com/gif.latex?%5Cinline%20P_%7Bac%7D) é a carga acidental do ambiente.
