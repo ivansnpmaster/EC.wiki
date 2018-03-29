@@ -42,7 +42,7 @@ Alguns exemplos de cargas acidentais em edifícios (NBR 6120):
 
 ***
 
-Conhecendo-se as cargas permanentes e acidentais, considera-se a carga final na laje como:
+Conhecendo-se as cargas permanentes e acidentais, considera-se a carga final na laje (![](https://latex.codecogs.com/gif.latex?%5Cinline%20P)) como:
 
 ![](https://latex.codecogs.com/gif.latex?P%3DP_%7Bpe%7D&plus;P_%7Bac%7D%3D%28g1&plus;g2&plus;g3&plus;g4%29&plus;P_%7Bac%7D)
 > Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20P_%7Bpe%7D) é a carga permanente total e ![](https://latex.codecogs.com/gif.latex?%5Cinline%20P_%7Bac%7D) é a carga acidental do ambiente.
