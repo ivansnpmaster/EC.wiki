@@ -9,7 +9,5 @@ Abaixo estão os tópicos abordados da matéria, os marcados foram elaborados e 
 - [x] [Pré-dimensionamento de pilares maciços](https://github.com/ivansnpmaster/estruturas-de-concreto-I/wiki/Pr%C3%A9-dimensionamento-de-pilares-maci%C3%A7os)
 - [x] [Cargas nas lajes](https://github.com/ivansnpmaster/estruturas-de-concreto-I/wiki/Cargas-nas-lajes)
 - [ ] Cargas nas vigas
-- [ ] Cargas nos pilares
-- [ ] Cargas acidentais em edifícios (NBR 6120)
 - [ ] Dimensionamento da taxa de armadura para lajes maciças apoiadas em uma direção
 - [ ] Dimensionamento da taxa de armadura para lajes maciças apoiadas em duas direções
