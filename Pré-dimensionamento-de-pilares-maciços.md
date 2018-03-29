@@ -28,7 +28,7 @@ Obtida a carga na base do pilar, pode-se obter a área da seção pelo quociente
 
 ***
 
-A **área mínima** de seção transversal para pilares é de **360 cm²** e deve ser adotada caso a equação acima dê um valor inferior.
+A **área mínima** de seção transversal para pilares é de **360** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm%5E%7B2%7D) e deve ser adotada caso a equação acima dê um valor inferior.
 
 Obtida a área da seção, pode-se finalmente obter a estimativa das dimensões do pilar. Tem-se previamente uma das dimensões (**19** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm) para pilares externos e **14** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm) para internos) e pode-se encontrar a restante a partir da equação da área do retângulo (![](https://latex.codecogs.com/gif.latex?%5Cinline%20A%3Dbase%5Ctimes%20altura)).
 
