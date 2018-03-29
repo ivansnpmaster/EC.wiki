@@ -24,7 +24,7 @@ As dimensões da área de influência das lajes em um determinado pilar são mon
 Obtida a carga na base do pilar, pode-se obter a área da seção pelo quociente, lembrando-se que ![](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Csigma%3DF/A):
 
 ![](https://latex.codecogs.com/gif.latex?A_%7Bi%7D%3D%5Cfrac%7BF_%7Bb%7Di%7D%7B%5Csigma%7D)
-> Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20A_%7Bi%7D) é a área da seção transversal do pilar ![](https://latex.codecogs.com/gif.latex?i), ![](https://latex.codecogs.com/gif.latex?%5Cinline%20F_%7Bb%7Di) é a força na base do pilar ![](https://latex.codecogs.com/gif.latex?i) em [![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN)] e ![](https://latex.codecogs.com/gif.latex?%5Csigma) é a tensão de serviço.
+> Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20A_%7Bi%7D) é a área da seção transversal do pilar ![](https://latex.codecogs.com/gif.latex?i) em [![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm%5E%7B2%7D)], ![](https://latex.codecogs.com/gif.latex?%5Cinline%20F_%7Bb%7Di) é a força na base do pilar ![](https://latex.codecogs.com/gif.latex?i) em [![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN)] e ![](https://latex.codecogs.com/gif.latex?%5Csigma) é a tensão de serviço em [![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/cm%5E%7B2%7D)].
 
 ***
 
