@@ -3,7 +3,7 @@ Os pilares são pré-dimensionados para atuarem com uma **tensão de serviço** 
 ***
 
 Deve-se considerar os seguintes tópicos para a obtenção das medidas de seção dos pilares:
-* Espessura dos blocos (**19** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm) para pilares externos e **14** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm) para internos);
+* Espessura dos blocos da parede (**19** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm) para pilares externos e **14** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm) para internos);
 * Tensão de serviço;
 * Carga por pavimento;
 * Número de pavimentos.
