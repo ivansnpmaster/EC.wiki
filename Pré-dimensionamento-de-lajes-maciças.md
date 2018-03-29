@@ -5,10 +5,10 @@ Para o pré-dimensionamento da espessura das lajes maciças, deve-se utilizar a 
 
 As dimensões mínimas especificadas na **NBR 6118/14** são:
 
-* h ≥ 7 cm para lajes de cobertura (não em balanço);
-* h ≥ 8 cm para lajes de piso (não em balanço);
-* h ≥ 10 cm para lajes em balanço;
-* h ≥ 10 cm para estacionamento para veículos até 30 kN;
-* h ≥ 12 cm para estacionamento para veículos com mais de 30 kN.
+* h ≥ 7 ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm) para lajes de cobertura (não em balanço);
+* h ≥ 8 ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm) para lajes de piso (não em balanço);
+* h ≥ 10 ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm) para lajes em balanço;
+* h ≥ 10 ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm) para estacionamento para veículos até 30 ![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN);
+* h ≥ 12 ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm) para estacionamento para veículos com mais de 30 ![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN).
 
 Tentar sempre **arredondar** para o **inteiro superior mais próximo**, a fim de **facilitar a confecção da forma da laje**, sempre se atentando ao mínimo exigido na norma.
