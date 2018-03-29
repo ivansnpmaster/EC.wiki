@@ -25,6 +25,6 @@ Para o pré-dimensionamento da **altura** de vigas, deve-se observar o número d
 
 Recomenda-se **não** pré-dimensionar vigas com **menos de 25** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm) de altura.
 
-Deve-se atentar, entretanto, que para lajes onde há a necessidade da passagem de tubulações, é necessário ajustar a altura da viga. Por exemplo, o teto de banheiros precisa de tubulações, deve-se considerar a espessura da laje do banheiro e a espessura do local onde ficará a tubulação. Para que as vigas não fiquem aparentes, além do usual método de **adotar alturas de 5 em 5 cm** para facilitar a montagem da forma, deve-se **cobrir toda essa espessura onde há a _tubulação + laje_**. Isso é muito importante.
+Deve-se atentar, entretanto, que para lajes onde há a necessidade da passagem de tubulações, é necessário ajustar a altura da viga. Por exemplo, o teto de banheiros precisa de tubulações, deve-se considerar a espessura da laje do banheiro e a espessura do local onde ficará a tubulação. Para que as vigas não fiquem aparentes, além do usual método de **adotar alturas de 5 em 5** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm) para facilitar a montagem da forma, deve-se **cobrir toda essa espessura onde há a _tubulação + laje_**. Isso é muito importante.
 
 Adota-se **bw ≥ 14** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm), podendo ser **≥ 12** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm) em casos especiais.
