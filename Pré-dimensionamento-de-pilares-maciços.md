@@ -1,4 +1,4 @@
-Os pilares são pré-dimensionados para atuarem com uma **tensão de serviço** (![](https://latex.codecogs.com/gif.latex?%5Csigma)) [](https://latex.codecogs.com/gif.latex?%5Csigma%20%3D1%2C0) de **1,0** a **1,5 kN/cm²** submetidos a uma ação de **10** a **12 kN/m²** por pavimento (carga por pavimento).
+Os pilares são pré-dimensionados para atuarem com uma **tensão de serviço** (![](https://latex.codecogs.com/gif.latex?%5Csigma)) [](https://latex.codecogs.com/gif.latex?%5Csigma%20%3D1%2C0) de **1,0** a **1,5** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/cm%5E%7B2%7D) submetidos a uma ação de **10** a **12** ![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/m%5E%7B2%7D) por pavimento (carga por pavimento).
 
 ***
 
