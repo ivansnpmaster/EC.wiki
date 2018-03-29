@@ -1,7 +1,7 @@
 Para o pré-dimensionamento da espessura das lajes maciças, deve-se utilizar a seguinte equação:
 
 ![](https://latex.codecogs.com/gif.latex?h%3D%5Cfrac%7Blx%7D%7B40%7D)
-> Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20h) é a altura da laje e ![](https://latex.codecogs.com/gif.latex?%5Cinline%20lx) a menor medida em **cm** de um dos lados da laje.
+> Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20h) é a altura da laje em [![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm)] e ![](https://latex.codecogs.com/gif.latex?%5Cinline%20lx) a menor medida em [![](https://latex.codecogs.com/gif.latex?%5Cinline%20cm)] de um dos lados da laje.
 
 As dimensões mínimas especificadas na **NBR 6118/14** são:
 
