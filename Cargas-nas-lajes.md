@@ -1,6 +1,6 @@
 Há basicamente dois tipos de cargas verticais em lajes maciças, **cargas permanentes** e **cargas acidentais**. A primeira sempre existirá na vida útil do edifício, a segunda é decorrente da utilização do ambiente. As cargas acidentais são tabeladas e definidas pela **NBR 6120**.
 
-As cargas permanentes podem ser subdivididas em 4 principais, sendo:
+As cargas permanentes podem ser subdivididas em quatro principais, sendo:
 
 ***
 
