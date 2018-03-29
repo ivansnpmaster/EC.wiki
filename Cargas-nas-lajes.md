@@ -4,7 +4,7 @@ As cargas permanentes podem ser subdivididas em quatro principais, sendo:
 
 ***
 
-* Peso próprio da laje (![](https://latex.codecogs.com/gif.latex?%5Cinline%20g1))
+* **Peso próprio da laje** (![](https://latex.codecogs.com/gif.latex?%5Cinline%20g1))
 
 ![](https://latex.codecogs.com/gif.latex?g1%3D%5Cgamma%20_%7Bc%7D%5Ctimes%20h)
 > Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cgamma%20_%7Bc%7D) é o peso específico do concreto em [![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/m%5E%7B3%7D)] e ![](https://latex.codecogs.com/gif.latex?%5Cinline%20h) é a altura da laje em [![](https://latex.codecogs.com/gif.latex?%5Cinline%20m)]. Portanto, a unidade de ![](https://latex.codecogs.com/gif.latex?%5Cinline%20g1) é [![](https://latex.codecogs.com/gif.latex?%5Cinline%20kN/m%5E%7B2%7D)], ficando em função da área da laje.
