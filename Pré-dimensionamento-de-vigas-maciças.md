@@ -5,7 +5,7 @@ Para o pré-dimensionamento da **altura** de vigas, deve-se observar o número d
 * Para **vigas contínuas** com mais de dois apoios, subdivide-se a viga em vigas menores, portanto:
 
 ![](https://latex.codecogs.com/gif.latex?h%3Dc%5Ctimes%20L)
-> Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20h) é a altura da viga, ![](https://latex.codecogs.com/gif.latex?%5Cinline%20L) é o comprimento do trecho e ![](https://latex.codecogs.com/gif.latex?%5Cinline%20c) é 0,75 para vigas nas extremidades e 0,7 para as demais. Adota-se a maior altura encontrada para toda a seção transversal.
+> Onde ![](https://latex.codecogs.com/gif.latex?%5Cinline%20h) é a altura da viga, ![](https://latex.codecogs.com/gif.latex?%5Cinline%20L) é o comprimento do trecho e ![](https://latex.codecogs.com/gif.latex?%5Cinline%20c) é **0,75** para vigas nas extremidades e **0,7** para as demais. Adota-se a maior altura encontrada para toda a seção transversal.
 
 ***
 
