@@ -1,4 +1,4 @@
-Seja bem-vind@!
+Seja bem-vindo(a)!
 
 Esta wiki é um **resumo de informações** para consulta da matéria **Estruturas de Concreto I** da Universidade de Mogi das Cruzes, *campus* Villa-Lobos/Lapa.
 
