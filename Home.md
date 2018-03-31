@@ -1,6 +1,6 @@
 Seja bem-vind@!
 
-Esta wiki é um **condensado de informações** para consulta da matéria **Estruturas de Concreto I** da Universidade de Mogi das Cruzes, *campus* Villa-Lobos/Lapa.
+Esta wiki é um **resumo de informações** para consulta da matéria **Estruturas de Concreto I** da Universidade de Mogi das Cruzes, *campus* Villa-Lobos/Lapa.
 
 Abaixo estão os tópicos abordados da matéria, os marcados foram elaborados e já estão disponíveis para consulta.
 
