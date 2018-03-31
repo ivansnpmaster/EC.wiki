@@ -10,6 +10,7 @@ Abaixo estão os tópicos abordados da matéria, os marcados foram elaborados e 
 - [x] [Cargas nas lajes](https://github.com/ivansnpmaster/estruturas-de-concreto-I/wiki/Cargas-nas-lajes)
 - [ ] Cargas nas vigas
 - [ ] Apoios em lajes
+- [ ] Domínios de deformação
 - [ ] Dimensionamento da taxa de armadura para laje maciça submetida à flexão normal simples apoiada em uma direção
 - [ ] Dimensionamento da taxa de armadura para laje maciça submetida à flexão normal simples apoiada em duas direções
 
