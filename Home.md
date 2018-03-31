@@ -12,3 +12,5 @@ Abaixo estão os tópicos abordados da matéria, os marcados foram elaborados e 
 - [ ] Apoios em lajes
 - [ ] Dimensionamento da taxa de armadura para lajes maciças apoiadas em uma direção
 - [ ] Dimensionamento da taxa de armadura para lajes maciças apoiadas em duas direções
+
+Para críticas/observações/correções, mande um e-mail para: **ivansnpmaster@gmail.com**
