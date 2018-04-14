@@ -9,7 +9,7 @@ Abaixo estão os tópicos abordados da matéria, os marcados foram elaborados e 
 - [x] [Pré-dimensionamento de pilares maciços](https://github.com/ivansnpmaster/estruturas-de-concreto-I/wiki/Pr%C3%A9-dimensionamento-de-pilares-maci%C3%A7os);
 - [ ] Cargas nas lajes;
 - [ ] Cargas nas vigas;
-- [ ] Apoios em lajes;
+- [ ] Tipos de apoios em lajes;
 - [ ] Domínios de deformação e linha neutra;
 - [ ] Dimensionamento da taxa de armadura para laje maciça submetida à flexão normal simples apoiada em uma direção;
 - [ ] Dimensionamento da taxa de armadura para laje maciça submetida à flexão normal simples apoiada em duas direções.
